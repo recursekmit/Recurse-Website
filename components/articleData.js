@@ -1,5 +1,18 @@
 export const articles = [
 	{
+		week: 8,
+		title: "Build a Mind That Builds Itself",
+		description:
+			"A self-improving system needs only three things: something to try, a way to score it, and permission to keep the result. What recursive self-improvement really is, why the scorer decides everything, and how to build loops that cannot quietly game their way to a high score.",
+		thumbnail: "/images/writes/edition-08.png",
+		mediumUrl:
+			"https://medium.com/@recursekmit/build-a-mind-that-builds-itself-8a82ee48961a",
+		substackUrl:
+			"https://recursekmit.substack.com/p/build-a-mind-that-builds-itself",
+		date: "2026-11-22",
+		author: "Srujan Reddy",
+	},
+	{
 		week: 7,
 		title: "Trust Issues: When AI Starts Taking Orders From Strangers",
 		description:
