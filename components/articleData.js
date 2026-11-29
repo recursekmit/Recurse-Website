@@ -1,5 +1,18 @@
 export const articles = [
 	{
+		week: 9,
+		title: "Why Haven’t We Made Images Clickable Yet?",
+		description:
+			"A family invitation sparks a simple question: why can’t a link live inside an image the way it does in a PDF or a webpage? A look at pixels versus containers, why platforms avoid clickable images (habit, phishing, scale), the image-map idea from the 1990s, and what a portable, safe standard would take.",
+		thumbnail: "/images/writes/edition-09.png",
+		mediumUrl:
+			"https://medium.com/@recursekmit/why-havent-we-made-images-clickable-yet-c488c2f2ae13",
+		substackUrl:
+			"https://recursekmit.substack.com/p/why-havent-we-made-images-clickable",
+		date: "2026-11-29",
+		author: "Greeshma Reddy",
+	},
+	{
 		week: 8,
 		title: "Build a Mind That Builds Itself",
 		description:
