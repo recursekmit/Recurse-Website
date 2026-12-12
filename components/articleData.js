@@ -1,5 +1,18 @@
 export const articles = [
 	{
+		week: 10,
+		title: "Every Lock Gets Picked: How Games Get Cracked, and How Denuvo Finally Broke",
+		description:
+			"Forty years of copy protection versus crackers: the two-byte jnz patch, Spyro's booby-trapped checksums, Denuvo's virtualized triggers and machine-bound tokens, and the 2025-26 hypervisor bypass that answers CPUID with a lie. The real stories and the engineering behind each one.",
+		thumbnail: "/images/writes/edition-10.png",
+		mediumUrl:
+			"https://medium.com/@recursekmit/bb92ae839ed9",
+		substackUrl:
+			"https://recursekmit.substack.com/p/every-lock-gets-picked-how-games",
+		date: "2026-12-13",
+		author: "Aditya Tipirneni",
+	},
+	{
 		week: 9,
 		title: "Why Haven’t We Made Images Clickable Yet?",
 		description:
