@@ -1,5 +1,18 @@
 export const articles = [
 	{
+		week: 11,
+		title: "Who Taught Computers to Code?",
+		description:
+			"Your computer doesn't understand Python, so who taught it? From rewiring ENIAC and the stored-program idea to binary, assembly, LLVM's shared IR, Grace Hopper and FORTRAN, bootstrapping self-hosting compilers, Canadian cross compilation and Ken Thompson's Reflections on Trusting Trust.",
+		thumbnail: "/images/writes/edition-11.png",
+		mediumUrl:
+			"https://medium.com/@recursekmit/who-taught-computers-to-code-38faca9ac7ef",
+		substackUrl:
+			"https://recursekmit.substack.com/p/who-taught-computers-to-code",
+		date: "2026-12-22",
+		author: "Chinmayee Wuriti",
+	},
+	{
 		week: 10,
 		title: "Every Lock Gets Picked: How Games Get Cracked, and How Denuvo Finally Broke",
 		description:
